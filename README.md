@@ -11,9 +11,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-YAML                             ███████████████████████░░   92.15 %
-Markdown                         ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 %
-Bash                             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
